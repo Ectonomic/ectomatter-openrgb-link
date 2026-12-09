@@ -7,7 +7,7 @@
   "id": "openrgb-link",
   "kind": "plugin",
   "name": "OpenRGB Link",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "protocol": 4,          // the core protocol it speaks
   "ectomatter": "0.1.0",    // the oldest Ectomatter it runs on
   "module": "core.wasm",  // built from module/ by tools/build-plugins.sh
